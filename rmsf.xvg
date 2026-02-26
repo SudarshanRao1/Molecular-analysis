@@ -1,0 +1,53 @@
+# This file was created Wed Feb 18 09:51:58 2026
+# Created by:
+#               :-) GROMACS - gmx rmsf, 2025.2-Ubuntu_2025.2_1 (-:
+# 
+# Executable:   /usr/bin/gmx
+# Data prefix:  /usr
+# Working dir:  /home/sudarshan/imi
+# Command line:
+#   gmx rmsf -s md.tpr -f md_fit.xtc -o rmsf.xvg -res
+# gmx rmsf is part of G R O M A C S:
+#
+# Gyas ROwers Mature At Cryogenic Speed
+#
+@    title "RMS fluctuation"
+@    xaxis  label "Residue"
+@    yaxis  label "(nm)"
+@TYPE xy
+   41   0.2621
+   42   0.1467
+   43   0.1219
+   44   0.0940
+   45   0.1006
+   46   0.1028
+   47   0.0761
+   48   0.0736
+   49   0.1237
+   50   0.1123
+   51   0.1355
+   52   0.1365
+   53   0.0825
+   54   0.0602
+   55   0.0559
+   56   0.0685
+   57   0.0640
+   58   0.0519
+   59   0.0673
+   60   0.0741
+   61   0.0622
+   62   0.0799
+   63   0.0903
+   64   0.0968
+   65   0.0718
+   66   0.0600
+   67   0.0919
+   68   0.1009
+   69   0.0915
+   70   0.0944
+   71   0.1210
+   72   0.1402
+   73   0.2159
+   74   0.3017
+   75   0.3045
+   76   0.3772
